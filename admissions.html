@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Niijo Academy</title>
+    <!-- FontAwesome Icon Kit for Icons -->
+    <script src="https://kit.fontawesome.com/d16a95f6f1.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .admission-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/bg.png');
+            background-size: cover;
+            background-position: center;
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 80px 40px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .admission-container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .admission-info h2,
+        .admission-form h2 {
+            color: #fea301;
+            font-family: 'Quicksand', sans-serif;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .admission-info ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .admission-info li {
+            margin-bottom: 15px;
+            font-family: 'Raleway', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .admission-info li i {
+            color: #01acfd;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .submit-btn {
+            background-color: #fea301;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #e59200;
+        }
+
+        @media (max-width: 768px) {
+            .admission-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Navigation Section -->
+        <nav class="nav-bar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="School Logo" />
+                <h3>Niijo Academy</h3>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="about.html" class="about">About</a></li>
+                <li><a href="facilities.html" class="facilities">Facilities</a></li>
+                <li><a href="admissions.html" class="admission">Admission</a></li>
+            </ul>
+            <!-- Contact Button -->
+            <button class="btn contact-btn">Contact</button>
+            <!-- Hamburger Menu for Mobile View -->
+            <button class="hamburger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div class="admission-hero">
+        <div>
+            <h1 style="font-size: 3rem; font-family: 'Quicksand', sans-serif;">Join Niijo Academy</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px; font-family: 'Raleway', sans-serif;">Forming Leaders of
+                Tomorrow</p>
+        </div>
+    </div>
+
+    <div class="admission-container">
+        <div class="admission-info">
+            <h2>Admission Criteria</h2>
+            <p style="margin-bottom: 20px; font-family: 'Raleway', sans-serif;">We look for curious, creative, and
+                compassionate students who are eager to learn and grow. Admission is open for Playgroup to Grade 8.</p>
+
+            <h3>Documents Required</h3>
+            <ul style="margin-top: 15px;">
+                <li><i class="fa-solid fa-check-circle"></i> Birth Certificate Copy</li>
+                <li><i class="fa-solid fa-check-circle"></i> 2 Passport Size Photos</li>
+                <li><i class="fa-solid fa-check-circle"></i> Previous Class Marksheet</li>
+                <li><i class="fa-solid fa-check-circle"></i> Transfer Certificate</li>
+            </ul>
+
+            <div style="margin-top: 30px; background: #def5ff; padding: 20px; border-radius: 10px;">
+                <h4 style="color: #01acfd; font-family: 'Quicksand', sans-serif; margin-bottom: 10px;">Need Help?</h4>
+                <p style="font-family: 'Raleway', sans-serif;">Call us at: <strong>+977-9800000000</strong></p>
+                <p style="font-family: 'Raleway', sans-serif;">Email: <strong>admissions@niijo.edu.np</strong></p>
+            </div>
+        </div>
+
+        <div class="admission-form">
+            <h2>Online Inquiry</h2>
+            <form>
+                <div class="form-group">
+                    <label>Student's Name</label>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Grade Applying For</label>
+                    <select>
+                        <option>Select Grade</option>
+                        <option>Playgroup</option>
+                        <option>Nursery</option>
+                        <option>KG</option>
+                        <option>Grade 1</option>
+                        <option>Grade 2</option>
+                        <option>Grade 3</option>
+                        <option>Grade 4</option>
+                        <option>Grade 5</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Parent/Guardian Name</label>
+                    <input type="text" placeholder="Parent's Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Mobile Number" required>
+                </div>
+                <div class="form-group">
+                    <label>Message/Query</label>
+                    <textarea rows="4" placeholder="Any specific questions?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn"
+                    onclick="event.preventDefault(); alert('Thank you for your inquiry! We will contact you soon.')">Submit
+                    Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer Section (Simplified version for reuse) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Footer Left Section -->
+            <div class="kids-education footer-row">
+                <div class="footer-logo">
+                    <img src="assets/kids-logo.png" alt="Kids Education Logo" />
+                    <h2>Niijo<br />Academy</h2>
+                </div>
+                <p>
+                    A school is an educational institution designed to provide learning environments in a peaceful
+                    manner.
+                </p>
+            </div>
+            <!-- Footer Middle Section with Links -->
+            <div class="about-school footer-row">
+                <div class="center">
+                    <h4>About School</h4>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="admissions.html">Admission</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Right Section with Social Media Links -->
+            <div class="keep-touch footer-row">
+                <div class="center">
+                    <h4>Keep In Touch</h4>
+                    <ul class="social-icons">
+                        <li><a href="#" class="home"><img src="assets/fb.png" alt="Facebook" /></a></li>
+                        <li><a href="#" class="about"><img src="assets/dribble.png" alt="Dribbble" /></a></li>
+                        <li><a href="#" class="facilities"><img src="assets/twitter.png" alt="Twitter" /></a></li>
+                        <li><a href="#" class="admission"><img src="assets/google+.png" alt="Google Plus" /></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">Made by Rajan</div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

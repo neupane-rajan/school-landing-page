@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities - Niijo Academy</title>
+    <script src="https://kit.fontawesome.com/d16a95f6f1.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .facility-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/hero-kids.png');
+            background-size: cover;
+            background-position: center;
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 80px 40px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .facility-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .facility-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .facility-img {
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .facility-img i {
+            font-size: 5rem;
+            color: #ccc;
+        }
+
+        .facility-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .facility-content {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .facility-content h3 {
+            color: #fea301;
+            font-family: 'Quicksand', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .facility-content p {
+            font-family: 'Raleway', sans-serif;
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Navigation Section -->
+        <nav class="nav-bar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="School Logo" />
+                <h3>Niijo Academy</h3>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="about.html" class="about">About</a></li>
+                <li><a href="facilities.html" class="facilities">Facilities</a></li>
+                <li><a href="admissions.html" class="admission">Admission</a></li>
+            </ul>
+            <!-- Contact Button -->
+            <button class="btn contact-btn">Contact</button>
+            <!-- Hamburger Menu for Mobile View -->
+            <button class="hamburger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div class="facility-hero">
+        <div>
+            <h1 style="font-size: 3rem; font-family: 'Quicksand', sans-serif;">World Class Facilities</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px; font-family: 'Raleway', sans-serif;">Providing the best
+                environment for learning</p>
+        </div>
+    </div>
+
+    <div class="facility-container">
+        <!-- Science Lab -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/sciencelab.jpg" alt="Science Lab">
+            </div>
+            <div class="facility-content">
+                <h3>Science Labs</h3>
+                <p>Fully equipped Physics, Chemistry, and Biology labs for practical learning and experiments.</p>
+            </div>
+        </div>
+
+        <!-- Computer Lab -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/computerlab.jpg" alt="Computer Lab">
+            </div>
+            <div class="facility-content">
+                <h3>Computer Lab</h3>
+                <p>Modern computer lab with high-speed internet to enhance digital literacy and programming skills.</p>
+            </div>
+        </div>
+
+        <!-- Library -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/library.jpg" alt="Library">
+            </div>
+            <div class="facility-content">
+                <h3>Library</h3>
+                <p>A vast collection of books, journals, and digital resources to foster a love for reading.</p>
+            </div>
+        </div>
+
+        <!-- Playground -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/sportground.jpg" alt="Sports Ground">
+            </div>
+            <div class="facility-content">
+                <h3>Sports Ground</h3>
+                <p>Spacious playground for football, basketball, and various outdoor activities.</p>
+            </div>
+        </div>
+
+        <!-- Transportation -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/schoolbus.jpg" alt="School Bus">
+            </div>
+            <div class="facility-content">
+                <h3>Transportation</h3>
+                <p>Safe and reliable bus service covering major routes of the city for easy commute.</p>
+            </div>
+        </div>
+
+        <!-- Cafeteria -->
+        <div class="facility-card">
+            <div class="facility-img">
+                <img src="assets/cafeteria.jpg" alt="Cafeteria">
+            </div>
+            <div class="facility-content">
+                <h3>Hygienic Cafeteria</h3>
+                <p>Serving healthy and nutritious meals to keep our students energetic throughout the day.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="kids-education footer-row">
+                <div class="footer-logo">
+                    <img src="assets/kids-logo.png" alt="Kids Education Logo" />
+                    <h2>Niijo<br />Academy</h2>
+                </div>
+                <p>A school is an educational institution designed to provide learning environments in a peaceful
+                    manner.</p>
+            </div>
+            <div class="about-school footer-row">
+                <div class="center">
+                    <h4>About School</h4>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="admissions.html">Admission</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="keep-touch footer-row">
+                <div class="center">
+                    <h4>Keep In Touch</h4>
+                    <ul class="social-icons">
+                        <li><a href="#" class="home"><img src="assets/fb.png" alt="Facebook" /></a></li>
+                        <li><a href="#" class="about"><img src="assets/dribble.png" alt="Dribbble" /></a></li>
+                        <li><a href="#" class="facilities"><img src="assets/twitter.png" alt="Twitter" /></a></li>
+                        <li><a href="#" class="admission"><img src="assets/google+.png" alt="Google Plus" /></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">Made by Rajan</div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
